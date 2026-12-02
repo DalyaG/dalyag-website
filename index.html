@@ -19,6 +19,28 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Frank+Ruhl+Libre:wght@500&family=Heebo:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Frank+Ruhl+Libre:wght@500&family=Heebo:wght@400;500;600&display=swap"></noscript>
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://dalyag.me/#person",
+    "name": "Dalya Gartzman",
+    "alternateName": "דליה גרצמן",
+    "url": "https://dalyag.me/",
+    "image": "https://dalyag.me/assets/img/og.jpg",
+    "jobTitle": "Biotech Entrepreneur, AI expert, Mathematician",
+    "worksFor": {"@type": "Organization", "@id": "https://www.renasis.bio/#organization", "name": "Renasis Bio", "url": "https://www.renasis.bio/"},
+    "sameAs": [
+      "https://www.linkedin.com/in/dalya-gar/",
+      "https://github.com/DalyaG",
+      "https://dalyag.medium.com/",
+      "https://dalyag.substack.com/",
+      "https://stackoverflow.com/users/2934048/dalyag",
+      "https://twitter.com/DalyaGar",
+      "https://www.facebook.com/dalyag"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,6 +52,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
       <ul class="nav" id="site-nav">
+        <li><a href="#renasis">Renasis Bio</a></li>
         <li><a href="#blog">Blog</a></li>
         <li><a href="#talks">Talks</a></li>
         <li><a href="#projects">Projects</a></li>
@@ -55,6 +78,7 @@
           <h1>Dalya Gartzman.<span class="he" lang="he">דליה גרצמן</span></h1>
           <p class="tagline"><b>Biotech Entrepreneur</b>, <b>AI expert</b>, <b>Mathematician</b>.</p>
           <nav class="pill-grid" aria-label="Sections">
+            <a class="pill renasis" href="#renasis">Renasis Bio</a>
             <a class="pill" href="#blog">Tech Blog</a>
             <a class="pill" href="#talks">Tech Talks</a>
             <a class="pill" href="#projects">GitHub Projects</a>
@@ -75,6 +99,30 @@
             <li><a href="https://twitter.com/DalyaGar" target="_blank" rel="noopener" aria-label="Twitter / X"><img src="assets/icons/twitter.png" alt=""></a></li>
             <li><a href="https://www.facebook.com/dalyag" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/icons/facebook.png" alt=""></a></li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Renasis Bio ===== -->
+    <section class="section alt" id="renasis">
+      <div class="container">
+        <div class="section-head">
+          <h2>Renasis Bio</h2>
+        </div>
+        <div class="grid">
+          <a class="card" href="https://www.renasis.bio/adpkd/" target="_blank" rel="noopener">
+            <div class="card-media"><img src="assets/img/renasis-adpkd.jpg" alt="" loading="lazy" style="object-position: left top"></div>
+            <div class="card-body"><span class="kicker">Renasis Bio</span><h3>ADPKD</h3><p>The disease at a glance, plus interactive maps of every ADPKD therapeutic program, active and discontinued.</p></div>
+          </a>
+          <a class="card" href="https://www.renasis.bio/blog/upregulation-gap/" target="_blank" rel="noopener">
+            <div class="card-media"><img src="assets/img/renasis-upregulation.jpg" alt="" loading="lazy"></div>
+            <div class="card-body"><span class="kicker">Renasis Bio Blog</span><h3>Now is the time for RNA upregulation</h3><p>In 4 out of 5 diseases with a known root cause, a target needs upregulation, yet most diseases with an approved drug are treated by downregulating a target.</p></div>
+          </a>
+          <a class="card" href="https://www.renasis.bio/blog/sm4rna-market/" target="_blank" rel="noopener">
+            <div class="card-media"><img src="assets/img/renasis-sm4rna.jpg" alt="" loading="lazy"></div>
+            <div class="card-body"><span class="kicker">Renasis Bio Blog</span><h3>RNA-targeting small molecule market</h3><p>The pipeline of RNA-targeting small molecules, by mechanism (upregulation, downregulation or other) and development stage.</p></div>
+          </a>
+          <a class="card more" href="https://www.renasis.bio/" target="_blank" rel="noopener">Read more on renasis.bio <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
